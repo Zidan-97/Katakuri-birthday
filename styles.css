@@ -1,0 +1,96 @@
+body {
+	background-image: url("images/one-piece-background2.jpg");
+	background-size: cover;
+	color: #FFFFF0;
+	text-align: center;
+	font-family: "Happy Monkey", system-ui;
+	margin: 0px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#header {
+	display: flex;
+	flex-direction: column;
+	justify-content: start;
+	align-items: center;
+}
+
+h1 , h2 , h3 , h4 , p {
+	text-shadow: 0px 0px 2px black;
+}
+
+#picture {
+	width: 250px;
+	border: 6px solid #60BFF5;
+	border-radius: 50%;
+}
+
+#bday-age {
+	background: #60BFF5;
+	padding: 5px 10px;
+	border-radius: 5px;
+	margin: 10px 0;
+}
+
+#bday-date {
+	background: #60BFF5;
+	padding: 5px 10px;
+	border-radius: 5px;
+	margin: 0;
+}
+
+#gift-section {
+	margin-top: 50px;
+}
+
+.gift-title {
+	margin-bottom: 10px;
+}
+
+.gift-hint {
+	margin-top: 0;
+}
+
+.gift-wrapper-img {
+	background-image: url("images/gift.jpg");
+	background-size: cover;
+	height: 218.181818px;
+	width: 400px;
+	border: 6px solid white;
+	border-radius: 10px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#gift-img-happy:hover {
+	background-image: url("images/happy-bday-one-piece.gif");
+}
+
+#gift-img-donuts:hover {
+	background-image: url("images/Katakuri-donuts.gif");
+}
+
+#gift-img-badass:hover {
+	background-image: url("images/Katakuri-badass.gif");
+}
+
+#gift-img-thumbs-up {
+	height: 389px;
+	background-size: 100% auto;
+}
+
+#gift-img-thumbs-up:hover {
+	background-image: url("images/Katakuri-thumbs-up.gif");
+}
+
+#footer {
+	width: 400px;
+	font-style: italic;
+	margin: 40px auto 20px auto;
+}
+
+a {
+	color: #FFFFF0;
+}
